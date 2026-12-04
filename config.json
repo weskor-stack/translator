@@ -1,0 +1,56 @@
+{
+    "commands": {
+        "cmtrq": {
+            "mapping": [
+                {
+                    "source": "Torque11_01",
+                    "measurement": "T",
+                    "item": 1
+                },
+                {
+                    "source": "Torque11_02",
+                    "measurement": "T",
+                    "item": 2
+                },
+                {
+                    "source": "Torque11_03",
+                    "measurement": "T",
+                    "item": 3
+                }
+            ]
+        },
+        "assemble": {
+            "mapping": [
+                {
+                    "source": "Altura_Servo",
+                    "measurement": "ALT",
+                    "item": 1
+                },
+                {
+                    "source": "Vel_Aprox",
+                    "measurement": "VA",
+                    "item": 1
+                },
+                {
+                    "source": "Distancia_Final",
+                    "measurement": "DF",
+                    "item": 1
+                }
+            ]
+        },
+        "modelos": {
+            "mapping": [
+                {
+                    "source": "Modelo1",
+                    "measurement": "M1",
+                    "item": 1
+                },
+                {
+                    "source": "Modelo2",
+                    "measurement": "M2",
+                    "item": 2
+                }
+            ]
+        }
+    }
+}
